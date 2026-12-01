@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Halaman Login</string>
+    <string name="judul_login">Selamat Datang</string>
+    <string name="subjudul_login">Silakan masuk untuk melanjutkan</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">Masuk</string>
+    <string name="lupa_password">Lupa password?</string>
+    <string name="btn_logout">Keluar</string>
+</resources>
